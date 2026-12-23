@@ -44,10 +44,10 @@ Paired by seed, the gain from the ViT teacher exceeds two standard errors for bo
 
 ## Explore
 
-- [README](https://github.com/hsbi-dlcv-eskeif-dawalibi/hunderassen-vit#readme): overview and quick start
-- [Architecture](https://github.com/hsbi-dlcv-eskeif-dawalibi/hunderassen-vit/blob/HEAD/docs/ARCHITECTURE.md) and [technical documentation](https://github.com/hsbi-dlcv-eskeif-dawalibi/hunderassen-vit/blob/HEAD/docs/TECHNICAL.md)
+- [README](https://github.com/hsbi-dlcv-eskeif-dawalibi/hunderassen-vit#readme): overview and results
+- [Architecture](https://github.com/hsbi-dlcv-eskeif-dawalibi/hunderassen-vit/blob/HEAD/docs/ARCHITECTURE.md)
 - Papers (LaTeX sources): [Station 1](https://github.com/hsbi-dlcv-eskeif-dawalibi/hunderassen-vit/tree/HEAD/paper/ms1) and [Station 2](https://github.com/hsbi-dlcv-eskeif-dawalibi/hunderassen-vit/tree/HEAD/paper/ms2)
-- [How to contribute](https://github.com/hsbi-dlcv-eskeif-dawalibi/hunderassen-vit/blob/HEAD/CONTRIBUTING.md) and [how to cite](https://github.com/hsbi-dlcv-eskeif-dawalibi/hunderassen-vit/blob/HEAD/CITATION.cff)
+- [How to cite](https://github.com/hsbi-dlcv-eskeif-dawalibi/hunderassen-vit/blob/HEAD/CITATION.cff)
 
 Documentation, code and commit messages are in English; the two papers are written in German.
 
@@ -58,8 +58,8 @@ Documentation, code and commit messages are in English; the two papers are writt
 | Wael Eskeif | [@weski17](https://github.com/weski17) |
 | Mohammad Tarek Dawalibi | [@Tareq1337](https://github.com/Tareq1337) |
 
-## Academic context
+## Context
 
-Project work in the module *Deep Learning for Computer Vision* (Prof. Dr.-Ing. Jan Rexilius), M.Sc. Computer Science (Informatik), Hochschule Bielefeld (HSBI), Campus Minden, winter semester 2026/27.
+Hochschule Bielefeld (HSBI), Campus Minden.
 
 Code is released under the [MIT License](https://github.com/hsbi-dlcv-eskeif-dawalibi/hunderassen-vit/blob/HEAD/LICENSE). The Oxford-IIIT Pet dataset (Parkhi et al., CVPR 2012) is licensed CC BY-SA 4.0 and is not part of the repository.
